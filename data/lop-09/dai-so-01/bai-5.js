@@ -135,6 +135,17 @@ DU_LIEU_BAI({
      "Bình phương hai vế: $2x - 1 = 9$, suy ra $x = 5$ (thỏa điều kiện)."
     ],
     "dapAn": "$x = 5$"
+   },
+   {
+    "muc": "Vận dụng",
+    "so": "Câu 8.",
+    "de": "Rút gọn biểu thức $\\sqrt{12} + \\sqrt{27}$",
+    "giai": [
+     "$\\sqrt{12} = 2\\sqrt{3}$.",
+     "$\\sqrt{27} = 3\\sqrt{3}$",
+     "Cộng lại: $2\\sqrt{3} + 3\\sqrt{3} = 5\\sqrt{3}$"
+    ],
+    "dapAn": "$5\\sqrt{3}$"
    }
   ]
  }
